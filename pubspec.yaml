@@ -1,0 +1,63 @@
+name: travelnow
+description: "A new Flutter project."
+
+publish_to: "none"
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  http:
+  intl:
+  logger:
+  url_launcher:
+  flutter_native_splash:
+  smooth_page_indicator:
+  connectivity_plus:
+  lottie:
+
+  iconsax:
+  cupertino_icons:
+
+  get:
+  get_storage:
+
+  readmore:
+  carousel_slider:
+  flutter_rating_bar:
+  capped_progress_indicator:
+
+  firebase_core:
+  firebase_auth: ^6.0.0
+  cloud_firestore:
+  firebase_storage:
+  google_sign_in: ^7.1.1
+  shimmer: ^3.0.0
+  google_fonts: ^6.3.1
+  replog_icons: ^0.0.3
+  numberpicker: ^2.1.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/logos/
+    - assets/icons/
+    - assets/images/
+    - assets/animations/
+    - assets/svgs/
+
+flutter_native_splash:
+  image: assets/images/app_icon.png
+  color: "#ffffff"
