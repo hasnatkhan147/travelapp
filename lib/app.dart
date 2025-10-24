@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:get/get_navigation/src/root/get_material_app.dart';
 import 'package:travelnow/modules/authentication/view/onboarding/onboarding_screen.dart';
+import 'package:travelnow/modules/prc/roatation_view.dart';
 import 'package:travelnow/utils/constants/text_strings.dart';
 import 'package:travelnow/utils/theme/theme.dart';
 

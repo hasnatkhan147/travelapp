@@ -624,6 +624,14 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "0.0.3"
+  rotation_three_d_effect:
+    dependency: "direct main"
+    description:
+      name: rotation_three_d_effect
+      sha256: dadd51b48d64c0f86c1fbb7128b5f5c4c7c29da4d9460b0cac1e1f4f3d4c924c
+      url: "https://pub.dev"
+    source: hosted
+    version: "0.4.0"
   shimmer:
     dependency: "direct main"
     description:

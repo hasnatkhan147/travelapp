@@ -18,12 +18,16 @@ class CustomTexts {
 
   // -- OnBoarding Texts
   static const String onBoardingTitle1 = "Welcome to";
+  static const String onBoardingSubtitle1 =
+      "Your Ultimate Fitness Companion App";
   static const String onBoardingTitle2 =
       "Start Your Journey Towards A More Active Lifestyle";
+  static const String onBoardingSubtitle2 =
+      "Discover Workouts, Nutrition Tips, and More";
   static const String onBoardingTitle3 =
       "Find Nutrition Tips That Fit Your Lifestyle";
-  static const String onBoardingTitle4 =
-      "A Community For You, Challenge Yourself";
+  static const String onBoardingSubtitle3 =
+      "Healthy Eating Made Simple with Personalized Guidance";
 
   // -- Authentication Forms
   static const String fullName = "Full Name";

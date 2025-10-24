@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
+import 'package:travelnow/modules/authentication/view/onboarding/login1.dart';
 import 'package:travelnow/utils/constants/image_strings.dart';
 import 'package:travelnow/utils/constants/text_strings.dart';
 import '../../controller/onboarding_controller.dart';
@@ -23,17 +24,17 @@ class OnboardingScreen extends StatelessWidget {
               _OnboardingPage(
                 image: CustomImages.onBoardingImage1,
                 title: CustomTexts.onBoardingTitle1,
-                subtitle: CustomTexts.onBoardingTitle1,
+                subtitle: CustomTexts.onBoardingSubtitle1,
               ),
               _OnboardingPage(
                 image: CustomImages.onBoardingImage2,
                 title: CustomTexts.onBoardingTitle2,
-                subtitle: CustomTexts.onBoardingTitle2,
+                subtitle: CustomTexts.onBoardingSubtitle2,
               ),
               _OnboardingPage(
                 image: CustomImages.onBoardingImage3,
                 title: CustomTexts.onBoardingTitle3,
-                subtitle: CustomTexts.onBoardingTitle3,
+                subtitle: CustomTexts.onBoardingSubtitle3,
               ),
             ],
           ),
@@ -53,7 +54,7 @@ class OnboardingScreen extends StatelessWidget {
                     onTap: () => controller.dotNavigationClick(dotIndex),
                     child: AnimatedContainer(
                       duration: const Duration(milliseconds: 220),
-                      margin: const EdgeInsets.symmetric(horizontal: 6),
+                      margin: const EdgeInsets.symmetric(horizontal: 3),
                       width: active ? 18 : 8,
                       height: 8,
                       decoration: BoxDecoration(
@@ -99,15 +100,9 @@ class OnboardingScreen extends StatelessWidget {
                   ),
 
                   // Next / Done
-                  TextButton(
-                    onPressed: () {
-                      if (index == controller.totalPages - 1) {
-                        // finished - navigate as needed
-                        // e.g. Get.offAllNamed(AppRoutes.LOGIN);
-                      } else {
-                        controller.nextPage();
-                      }
-                    },
+                  ElevatedButton(
+                    onPressed: controller
+                        .nextPage, // always call controller.nextPage()
                     child: Text(
                       index == controller.totalPages - 1 ? 'Done' : 'Next',
                       style: const TextStyle(color: Colors.white),
@@ -137,32 +132,42 @@ class _OnboardingPage extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return Stack(
-      fit: StackFit.expand,
+    return Column(
       children: [
-        Image.asset(image, fit: BoxFit.cover),
-        Container(color: Colors.black.withOpacity(0.45)),
+        Image.asset(image, fit: BoxFit.fill),
         Padding(
           padding: const EdgeInsets.symmetric(horizontal: 30.0),
-          child: Column(
-            mainAxisAlignment: MainAxisAlignment.center,
-            children: [
-              Text(
-                title,
-                style: const TextStyle(
-                  color: Colors.white,
-                  fontSize: 28,
-                  fontWeight: FontWeight.bold,
+          child: Container(
+            width: 400,
+            height: 200,
+            decoration: BoxDecoration(
+              color: Colors.white,
+              borderRadius: BorderRadius.circular(17),
+            ),
+            child: Column(
+              mainAxisAlignment: MainAxisAlignment.center,
+              children: [
+                Text(
+                  title,
+                  style: const TextStyle(
+                    color: Color.fromARGB(255, 169, 0, 163),
+                    fontSize: 28,
+                    fontWeight: FontWeight.bold,
+                  ),
+                  textAlign: TextAlign.center,
                 ),
-                textAlign: TextAlign.center,
-              ),
-              const SizedBox(height: 16),
-              Text(
-                subtitle,
-                style: const TextStyle(color: Colors.white70, fontSize: 18),
-                textAlign: TextAlign.center,
-              ),
-            ],
+                SingleChildScrollView(scrollDirection: Axis.vertical),
+                const SizedBox(height: 16),
+                Text(
+                  subtitle,
+                  style: const TextStyle(
+                    color: Color.fromARGB(255, 169, 0, 163),
+                    fontSize: 18,
+                  ),
+                  textAlign: TextAlign.center,
+                ),
+              ],
+            ),
           ),
         ),
       ],

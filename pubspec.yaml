@@ -20,7 +20,7 @@ dependencies:
   smooth_page_indicator:
   connectivity_plus:
   lottie:
-
+  rotation_three_d_effect: 0.4.0 
   iconsax:
   cupertino_icons:
 

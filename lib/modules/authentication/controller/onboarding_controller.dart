@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
+import 'package:travelnow/modules/authentication/view/onboarding/login1.dart';
 
 class OnboardingController extends GetxController {
   static OnboardingController get instance => Get.find();
@@ -24,8 +25,7 @@ class OnboardingController extends GetxController {
   void nextPage() {
     final int next = currentIndex.value + 1;
     if (next >= totalPages) {
-      // finished onboarding - navigate to login/home as required
-      // e.g. Get.offAllNamed(AppRoutes.LOGIN);
+      Get.to(() => const Login1());
     } else {
       pageController.animateToPage(
         next,
